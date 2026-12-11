@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
 <rect width="1600" height="420" fill="#FEFAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.2 — MANTRA LOCKUP</text>
-<polygon points="300,165 330,206 270,206" fill="#283618"/><rect x="296" y="206" width="7" height="10" fill="#283618"/><path d="M 267 224 Q 284 217 300 224 T 333 224" fill="none" stroke="#D4A373" stroke-width="4"/><path d="M 267 236 Q 284 229 300 236 T 333 236" fill="none" stroke="#D4A373" stroke-width="4"/>
-<text textLength="330" lengthAdjust="spacingAndGlyphs" x="376" y="242" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#283618" text-anchor="start" font-weight="700">FJORDEN</text>
-<text x="720" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#283618">®</text>
-<rect x="770" y="160" width="3" height="82" fill="#D4A373"/>
-<text x="771" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#D4A373" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="812" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#283618">WAXED.</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B4A" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+<rect x="6" y="6" width="1588" height="408" fill="none" stroke="#283618" stroke-width="2.5"/><rect x="14" y="14" width="1572" height="392" fill="none" stroke="#283618" stroke-width="1"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.2 — MANTRA LOCKUP — WORDMARK + MANTRA</text>
+<polygon points="210,157.8 256.8,244.2 163.2,244.2" fill="#283618"/><path d="M152.4,256.8 Q181.2,244.2 210,256.8 T267.6,256.8" fill="none" stroke="#D4A373" stroke-width="4.5"/><path d="M152.4,273.0 Q181.2,260.4 210,273.0 T267.6,273.0" fill="none" stroke="#D4A373" stroke-width="4.5"/>
+<line x1="330" y1="120" x2="330" y2="300" stroke="#D4A373" stroke-width="2"/>
+<text x="380" y="225" font-family="'PT Serif', Georgia, serif" font-size="84" letter-spacing="2" fill="#283618" text-anchor="start" font-weight="700">FJORDEN</text>
+<text x="380" y="285" font-family="'IBM Plex Mono', monospace" font-size="26" letter-spacing="4" fill="#606C38" text-anchor="start" font-weight="400">|  WAXED.</text>
+<line x1="380" y1="330" x2="1180" y2="330" stroke="#D4A373" stroke-width="1.5"/>
+<text x="380" y="360" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8A8464" text-anchor="start" font-weight="400">MANTRA GAP = 1.0X · MANTRA SET IN MONO, TRACKED +0.25 EM</text>
+<text x="1540" y="360" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#D4A373" text-anchor="end" font-weight="400">DO NOT STACK MANTRA UNDER WORDMARK</text>
 </svg>

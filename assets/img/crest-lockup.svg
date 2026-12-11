@@ -1,14 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
 <rect width="1600" height="500" fill="#FEFAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
-<rect x="217" y="86" width="929" height="330" fill="none" stroke="#9AA08A" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="217" y="78" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9AA08A" text-anchor="start" font-weight="400">CLEAR SPACE — 1 PORTAL-HEIGHT</text>
-<polygon points="405,196 449,256 361,256" fill="#283618"/><rect x="400" y="256" width="11" height="15" fill="#283618"/><path d="M 356 284 Q 381 273 405 284 T 454 284" fill="none" stroke="#D4A373" stroke-width="6"/><path d="M 356 302 Q 381 291 405 302 T 454 302" fill="none" stroke="#D4A373" stroke-width="6"/>
-<text textLength="480" lengthAdjust="spacingAndGlyphs" x="520" y="312" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="170" letter-spacing="-3" fill="#283618" text-anchor="start" font-weight="700">FJORDEN</text>
-<text x="1016" y="222" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#283618">®</text>
-<line x1="459" y1="345" x2="520" y2="345" stroke="#D4A373" stroke-width="2"/><line x1="459" y1="339" x2="459" y2="351" stroke="#D4A373" stroke-width="2"/><line x1="520" y1="339" x2="520" y2="351" stroke="#D4A373" stroke-width="2"/>
-<text x="490" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D4A373" text-anchor="middle" font-weight="400">0.5X</text>
-<line x1="300" y1="196" x2="300" y2="306" stroke="#D4A373" stroke-width="2"/><line x1="294" y1="196" x2="306" y2="196" stroke="#D4A373" stroke-width="2"/><line x1="294" y1="306" x2="306" y2="306" stroke="#D4A373" stroke-width="2"/>
-<text x="278" y="251" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D4A373" text-anchor="middle" transform="rotate(-90 278 251)">1.0X = PORTAL HEIGHT</text>
-<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B4A" text-anchor="start" font-weight="400">PORTAL 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+<rect x="6" y="6" width="1588" height="488" fill="none" stroke="#283618" stroke-width="2.5"/><rect x="14" y="14" width="1572" height="472" fill="none" stroke="#283618" stroke-width="1"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.1 — LOGO LOCKUP — CONSTRUCTION · CLEAR SPACE 0.5X</text>
+<rect x="120" y="110" width="300" height="300" fill="none" stroke="#606C38" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polygon points="270,202.0 322.0,298.0 218.0,298.0" fill="#283618"/><path d="M206.0,312.0 Q238.0,298.0 270,312.0 T334.0,312.0" fill="none" stroke="#D4A373" stroke-width="5.0"/><path d="M206.0,330.0 Q238.0,316.0 270,330.0 T334.0,330.0" fill="none" stroke="#D4A373" stroke-width="5.0"/>
+<text x="120" y="440" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8A8464" text-anchor="start" font-weight="400"></text>
+<text x="270" y="445" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8A8464" text-anchor="middle" font-weight="400">0.5X CLEAR SPACE ON ALL SIDES</text>
+<line x1="120" y1="96" x2="420" y2="96" stroke="#D4A373" stroke-width="1.5"/><line x1="120" y1="90" x2="120" y2="102" stroke="#D4A373" stroke-width="1.5"/><line x1="420" y1="90" x2="420" y2="102" stroke="#D4A373" stroke-width="1.5"/>
+<text x="270" y="84" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#D4A373" text-anchor="middle" font-weight="400">1.0X</text>
+<text x="560" y="250" font-family="'PT Serif', Georgia, serif" font-size="110" letter-spacing="2" fill="#283618" text-anchor="start" font-weight="700">FJORDEN</text>
+<text x="560" y="300" font-family="'PT Serif', Georgia, serif" font-size="34" letter-spacing="6" fill="#606C38" text-anchor="start" font-weight="700">WAXED.</text>
+<line x1="520" y1="150" x2="1540" y2="150" stroke="#606C38" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="200" x2="1540" y2="200" stroke="#606C38" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="250" x2="1540" y2="250" stroke="#606C38" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="300" x2="1540" y2="300" stroke="#606C38" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="350" x2="1540" y2="350" stroke="#606C38" stroke-width="0.75" opacity="0.35"/>
+<text x="1540" y="440" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8A8464" text-anchor="end" font-weight="400">GRID 8 PT · BASELINE 50</text>
+<text x="64" y="472" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8A8464" text-anchor="start" font-weight="400">LOCKUP NEVER SET SMALLER THAN 24 MM · NEVER RE-DRAWN, ONLY SCALED</text>
 </svg>

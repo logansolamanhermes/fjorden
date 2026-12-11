@@ -1,36 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#FEFAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
-<rect x="64" y="88" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="64" y="88" width="72" height="10" fill="#D4A373"/>
-<g transform="rotate(8 304 238)"><polygon points="274,194 301,231 247,231" fill="#283618"/><rect x="271" y="231" width="7" height="10" fill="#283618"/><path d="M 243 248 Q 259 242 274 248 T 305 248" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 243 259 Q 259 252 274 259 T 305 259" fill="none" stroke="#D4A373" stroke-width="3"/><text x="312" y="254" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#283618">FJORDEN</text></g>
-<text x="80" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">1 · tilt (8°)</text>
-<rect x="576" y="88" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="576" y="88" width="72" height="10" fill="#D4A373"/>
-<g transform="translate(666 218) scale(1.3 1)"><polygon points="60,0 87,37 33,37" fill="#283618"/><rect x="57" y="37" width="7" height="10" fill="#283618"/><path d="M 29 54 Q 45 48 60 54 T 91 54" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 29 65 Q 45 58 60 65 T 91 65" fill="none" stroke="#D4A373" stroke-width="3"/><text x="110" y="34" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="-1.2" font-weight="700" fill="#283618">FJORDEN</text></g>
-<text x="592" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">2 · horizontal stretch</text>
-<rect x="1088" y="88" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="1088" y="88" width="72" height="10" fill="#D4A373"/>
-<polygon points="1298,202 1325,239 1271,239" fill="#C9C5B6"/><rect x="1295" y="239" width="7" height="10" fill="#C9C5B6"/><path d="M 1267 256 Q 1283 250 1298 256 T 1329 256" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 1267 267 Q 1283 260 1298 267 T 1329 267" fill="none" stroke="#D4A373" stroke-width="3"/>
-<polygon points="1298,194 1325,231 1271,231" fill="#283618"/><rect x="1295" y="231" width="7" height="10" fill="#283618"/><path d="M 1267 248 Q 1283 242 1298 248 T 1329 248" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 1267 259 Q 1283 252 1298 259 T 1329 259" fill="none" stroke="#D4A373" stroke-width="3"/>
-<text x="1336" y="254" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#283618">FJORDEN</text>
-<text x="1104" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">3 · drop shadow</text>
-<rect x="64" y="480" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="64" y="480" width="72" height="10" fill="#D4A373"/>
-<polygon points="154,600 178,633 130,633" fill="#283618"/><rect x="151" y="633" width="6" height="8" fill="#283618"/><path d="M 127 648 Q 141 642 154 648 T 181 648" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 127 658 Q 141 652 154 658 T 181 658" fill="none" stroke="#D4A373" stroke-width="3"/>
-<text x="209" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" letter-spacing="-1.1" font-weight="700" fill="#283618">FJORDEN</text><text x="394" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" fill="#5A6B4A">Synthetic</text>
-<text x="80" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">4 · next to the word “synthetic”</text>
-<rect x="576" y="480" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="576" y="480" width="72" height="10" fill="#D4A373"/>
-<polygon points="660,576 671,591 649,591" fill="#283618"/><rect x="659" y="591" width="3" height="4" fill="#283618"/><path d="M 647 598 Q 654 596 660 598 T 673 598" fill="none" stroke="#D4A373" stroke-width="2"/><path d="M 647 603 Q 654 600 660 603 T 673 603" fill="none" stroke="#D4A373" stroke-width="2"/>
-<text x="676" y="598" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#283618">WAXED.</text>
-<polygon points="660,626 671,641 649,641" fill="#283618"/><rect x="659" y="641" width="3" height="4" fill="#283618"/><path d="M 647 648 Q 654 646 660 648 T 673 648" fill="none" stroke="#D4A373" stroke-width="2"/><path d="M 647 653 Q 654 650 660 653 T 673 653" fill="none" stroke="#D4A373" stroke-width="2"/>
-<text x="676" y="648" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#283618">MEASURED</text>
-<text x="646" y="700" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B4A" text-anchor="start" font-weight="400">BULLET USE — PROHIBITED</text>
-<text x="592" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">5 · used as a bullet point</text>
-<rect x="1088" y="480" width="480" height="360" fill="#FFFDF2" stroke="#283618" stroke-width="1"/>
-<rect x="1088" y="480" width="72" height="10" fill="#D4A373"/>
-<polygon points="1298,586 1325,623 1271,623" fill="#D4A373"/><rect x="1295" y="623" width="7" height="10" fill="#D4A373"/><path d="M 1267 640 Q 1283 634 1298 640 T 1329 640" fill="none" stroke="#D4A373" stroke-width="3"/><path d="M 1267 651 Q 1283 644 1298 651 T 1329 651" fill="none" stroke="#D4A373" stroke-width="3"/>
-<text x="1336" y="646" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#D4A373">FJORDEN</text>
-<text x="1104" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#283618" text-anchor="start" font-weight="400">6 · re-coloured accent</text>
+<rect x="6" y="6" width="1588" height="888" fill="none" stroke="#283618" stroke-width="2.5"/><rect x="14" y="14" width="1572" height="872" fill="none" stroke="#283618" stroke-width="1"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#D4A373">FIG 02.3 — LOGO MISUSE — THREE REJECTS</text>
+<rect x="64" y="110" width="448" height="560" fill="none" stroke="#606C38" stroke-width="1.5"/>
+<g transform="rotate(12 288 330)"><polygon points="288,280.7 332.2,362.3 243.8,362.3" fill="#283618"/><path d="M233.6,374.2 Q260.8,362.3 288,374.2 T342.4,374.2" fill="none" stroke="#D4A373" stroke-width="4.25"/><path d="M233.6,389.5 Q260.8,377.6 288,389.5 T342.4,389.5" fill="none" stroke="#D4A373" stroke-width="4.25"/></g>
+<text x="288" y="500" font-family="'PT Serif', Georgia, serif" font-size="44" letter-spacing="1.5" fill="#283618" text-anchor="middle" font-weight="700">FJORDEN</text>
+<line x1="232" y1="180" x2="344" y2="290" stroke="#B3402E" stroke-width="10"/><line x1="344" y1="180" x2="232" y2="290" stroke="#B3402E" stroke-width="10"/>
+<text x="288" y="620" font-family="'PT Serif', Georgia, serif" font-size="22" letter-spacing="1.5" fill="#283618" text-anchor="middle" font-weight="700">DO NOT TILT</text>
+<text x="288" y="650" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#8A8464" text-anchor="middle" font-weight="400">ROTATED 12° — THE MARK IS NEVER ANGLED</text>
+<rect x="576" y="110" width="448" height="560" fill="none" stroke="#606C38" stroke-width="1.5"/>
+<g transform="translate(800 330) scale(1.45 0.8) translate(-224 -330)"><polygon points="800,280.7 844.2,362.3 755.8,362.3" fill="#283618"/><path d="M745.6,374.2 Q772.8,362.3 800,374.2 T854.4,374.2" fill="none" stroke="#D4A373" stroke-width="4.25"/><path d="M745.6,389.5 Q772.8,377.6 800,389.5 T854.4,389.5" fill="none" stroke="#D4A373" stroke-width="4.25"/></g>
+<text x="800" y="500" font-family="'PT Serif', Georgia, serif" font-size="44" letter-spacing="1.5" fill="#283618" text-anchor="middle" font-weight="700">FJORDEN</text>
+<line x1="744" y1="180" x2="856" y2="290" stroke="#B3402E" stroke-width="10"/><line x1="856" y1="180" x2="744" y2="290" stroke="#B3402E" stroke-width="10"/>
+<text x="800" y="620" font-family="'PT Serif', Georgia, serif" font-size="22" letter-spacing="1.5" fill="#283618" text-anchor="middle" font-weight="700">DO NOT STRETCH</text>
+<text x="800" y="650" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#8A8464" text-anchor="middle" font-weight="400">SCALED 130% WIDE — PROPORTIONS ARE FIXED</text>
+<rect x="1088" y="110" width="448" height="560" fill="none" stroke="#606C38" stroke-width="1.5"/>
+<polygon points="1312,280.7 1356.2,362.3 1267.8,362.3" fill="#7C3AED"/><path d="M1257.6,374.2 Q1284.8,362.3 1312,374.2 T1366.4,374.2" fill="none" stroke="#7C3AED" stroke-width="4.25"/><path d="M1257.6,389.5 Q1284.8,377.6 1312,389.5 T1366.4,389.5" fill="none" stroke="#7C3AED" stroke-width="4.25"/>
+<text x="1312" y="500" font-family="'PT Serif', Georgia, serif" font-size="44" letter-spacing="1.5" fill="#7C3AED" text-anchor="middle" font-weight="700">FJORDEN</text>
+<line x1="1256" y1="180" x2="1368" y2="290" stroke="#B3402E" stroke-width="10"/><line x1="1368" y1="180" x2="1256" y2="290" stroke="#B3402E" stroke-width="10"/>
+<text x="1312" y="620" font-family="'PT Serif', Georgia, serif" font-size="22" letter-spacing="1.5" fill="#283618" text-anchor="middle" font-weight="700">DO NOT RECOLOUR</text>
+<text x="1312" y="650" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#8A8464" text-anchor="middle" font-weight="400">SET IN A NON-PALETTE COLOUR</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="400">ANNOTATION RED IS FOR REJECTION MARKS ONLY — NEVER A BRAND COLOUR</text>
 </svg>
